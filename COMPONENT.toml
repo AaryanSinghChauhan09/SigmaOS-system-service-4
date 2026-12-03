@@ -10,3 +10,9 @@ description = "SigmaOS sigmaos-system-service-4 component"
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-system-service-3"
+date = "2026-12-04"
+note = "Generated duplicate of SigmaOS-system-service-3 (identical implementation modulo numbering); repo archived (reversible via unarchive)."
