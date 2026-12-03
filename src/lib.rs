@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-system-service-4: system service 4 component model.
 //!
 //! Real implementation: services, events, validation, deterministic storage.
