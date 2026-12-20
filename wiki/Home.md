@@ -1,6 +1,6 @@
 # SigmaOS-system-service-4
 
-SigmaOS sigmaos-system-service-4 component
+System service 4 component for SigmaOS.
 
 ## Overview
 
