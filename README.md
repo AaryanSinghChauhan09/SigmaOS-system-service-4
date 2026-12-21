@@ -6,6 +6,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~716 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-system-service`
+
+Generated duplicate of SigmaOS-system-service (identical implementation modulo numbering); repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
