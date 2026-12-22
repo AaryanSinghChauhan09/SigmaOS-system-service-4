@@ -3,7 +3,7 @@ name = "SigmaOS-system-service-4"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS system-service-4 component"
+description = "system-service-4 — systemd unit file inspection and verification"
 
 [lib]
 name = "system_service_4"
