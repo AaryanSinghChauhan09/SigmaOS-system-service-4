@@ -1,6 +1,6 @@
 # SigmaOS-system-service-4
 
-- **Description:** System service 4 component for SigmaOS
+- **Description:** system-service-4 — systemd unit file inspection and verification
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~716 non-empty LOC
