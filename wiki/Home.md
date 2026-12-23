@@ -4,7 +4,7 @@ System service 4 component for SigmaOS.
 
 ## Overview
 
-`SigmaOS-system-service-4` — system-service-4 — systemd unit file inspection and verification. It follows the fleet-wide
+`SigmaOS-system-service-4` — Systemd unit file inspection and verification. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
