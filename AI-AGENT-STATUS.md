@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-system-service-4
-- **Description:** system-service-4 — systemd unit file inspection and verification
+- **Description:** Systemd unit file inspection and verification
 - **Implementation:** Rust — 2 source file(s), ~716 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** chore: normalize maturity status vocabulary; regen agent status (2026-12-23)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
