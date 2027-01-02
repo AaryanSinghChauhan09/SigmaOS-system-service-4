@@ -14,6 +14,7 @@
 //! Env: SIGMAOS_SYSTEMD_ANALYZE (default "systemd-analyze"),
 //! SIGMAOS_SYSTEMCTL (default "systemctl").
 
+#![forbid(unsafe_code)]
 use std::collections::BTreeMap;
 use std::fmt;
 use std::fs;

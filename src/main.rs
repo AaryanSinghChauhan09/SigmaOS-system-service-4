@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! sigmaos-system-service-4 — unit file verify/lint CLI.
 
